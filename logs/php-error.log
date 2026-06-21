@@ -1,0 +1,31 @@
+[21-Jun-2026 13:59:42 America/New_York] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\xampp\htdocs\ODIN9\includes\functions.php:474) in C:\xampp\htdocs\ODIN9\includes\auth.php on line 239
+[21-Jun-2026 13:59:58 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function getActiveSports() in C:\xampp\htdocs\ODIN9\public\index.php:25
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\ODIN9\public\index.php on line 25
+[21-Jun-2026 14:00:06 America/New_York] PHP Fatal error:  Cannot redeclare getSportPositions() (previously declared in C:\xampp\htdocs\ODIN9\includes\sports_helper.php:560) in C:\xampp\htdocs\ODIN9\config\sports.php on line 448
+[21-Jun-2026 14:00:32 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function isCurrentPage() in C:\xampp\htdocs\ODIN9\includes\header.php:119
+Stack trace:
+#0 C:\xampp\htdocs\ODIN9\public\index.php(153): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\ODIN9\includes\header.php on line 119
+[21-Jun-2026 14:00:39 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function isCurrentPage() in C:\xampp\htdocs\ODIN9\includes\header.php:119
+Stack trace:
+#0 C:\xampp\htdocs\ODIN9\public\index.php(153): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\ODIN9\includes\header.php on line 119
+[21-Jun-2026 14:00:43 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function isCurrentPage() in C:\xampp\htdocs\ODIN9\includes\header.php:119
+Stack trace:
+#0 C:\xampp\htdocs\ODIN9\public\index.php(153): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\ODIN9\includes\header.php on line 119
+[21-Jun-2026 14:00:54 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function getSportStatusClass() in C:\xampp\htdocs\ODIN9\includes\navbar.php:38
+Stack trace:
+#0 C:\xampp\htdocs\ODIN9\public\index.php(154): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\ODIN9\includes\navbar.php on line 38
+[21-Jun-2026 14:01:00 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function getSportStatusClass() in C:\xampp\htdocs\ODIN9\includes\navbar.php:38
+Stack trace:
+#0 C:\xampp\htdocs\ODIN9\public\index.php(154): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\ODIN9\includes\navbar.php on line 38
